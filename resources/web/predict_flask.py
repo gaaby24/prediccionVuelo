@@ -25,7 +25,7 @@ import datetime
 
 # Setup Kafka
 from kafka import KafkaProducer
-producer = KafkaProducer(bootstrap_servers=['localhost:9092'],api_version=(0,10))
+producer = KafkaProducer(bootstrap_servers=['localhost:9092'])
 PREDICTION_TOPIC = 'flight-delay-ml-request'
 
 import uuid
@@ -541,5 +541,5 @@ if __name__ == "__main__":
     app.run(
     debug=True,
     host='0.0.0.0',
-    port='5001'
+    port='5000'
   )
